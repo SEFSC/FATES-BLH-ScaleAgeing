@@ -28,7 +28,7 @@ coloredlogs==15.0.1
 flatbuffers==25.2.10
 humanfriendly==10.0
 mpmath==1.3.0
-protobuf==6.31.1
+protobuf==6.33.5
 pyreadline3==3.5.4
 segment-anything==1.0
 sympy==1.14.0
